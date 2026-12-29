@@ -3,13 +3,13 @@
 
 <p align="left"> <a href="https://twitter.com/softwareengrgb" target="blank"><img src="https://img.shields.io/twitter/follow/softwareengrgb?logo=twitter&style=for-the-badge" alt="softwareengrgb" /></a> </p>
 
-- 🔭 I’m currently working on [The Wisdom Room](https://www.thewisdomroom.net/)
+- 🔭 I’m currently working on [Managely](https://www.managely.online/)
 
-- 🌱 I’m currently learning **Nest.js and Redis**
+- 🌱 I’m currently learning **Nest.js and AI Evals**
 
 - 👯 I’m looking to collaborate on **any software project**
 
-- 👨‍💻 All of my projects are available at [https://portfolio-nu-bice-64160s90su.vercel.app/](https://portfolio-nu-bice-64160s90su.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://mitchelsho.me/](https://mitchelsho.me/)
 
 - 💬 Ask me about **react.js, next.js, node.js and PostgreSQL**
 
