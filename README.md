@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mitchel</h1>
-<h3 align="center">A passionate Software Engineer, with a focus on Full-Stack Web Development</h3>
+<h3 align="center">A passionate Software & AI Engineer, with a focus on Full-Stack web and mobile AI-integrated applications</h3>
 
 <p align="left"> <a href="https://twitter.com/softwareengrgb" target="blank"><img src="https://img.shields.io/twitter/follow/softwareengrgb?logo=twitter&style=for-the-badge" alt="softwareengrgb" /></a> </p>
 
